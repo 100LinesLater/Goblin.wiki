@@ -1,3 +1,7 @@
+# Sample State
+
+``` js
+
 {
   entities: {
     stocks: {
@@ -109,3 +113,5 @@
   },
   session: { currentUserId: 39 }
 }
+
+```
