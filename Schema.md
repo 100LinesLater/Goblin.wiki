@@ -1,6 +1,6 @@
 # Goblinhood Schema
 
-## User
+## `User`
 | column_name | data_type | details |
 |-------------|-----------|-------------------------|
 | `id` | `integer` | `not null: primary key`|
@@ -13,7 +13,7 @@
 Buying Power is in cents. 
 <br/>
 
-## Stock
+## `Stock`
 | column_name | data_type | details |
 |-------------|-----------|-------------------------|
 | `id` | `integer` | `not null: primary key`|
@@ -21,7 +21,7 @@ Buying Power is in cents.
 
 <br/>
 
-## Portfolio
+## `Portfolio`
 | column_name | data_type | details |
 |-------------|-----------|-------------------------|
 | `id` | `integer` | `not null: primary key`|
@@ -31,7 +31,7 @@ Buying Power is in cents.
 
 <br/>
 
-## Watchlist
+## `Watchlist`
 | column_name | data_type | details |
 |-------------|-----------|-------------------------|
 | `id` | `integer` | `not null: primary key`|
@@ -40,7 +40,7 @@ Buying Power is in cents.
 
 <br/>
 
-## Transactions
+## `Transactions`
 | column_name | data_type | details |
 |-------------|-----------|-------------------------|
 | `id` | `integer` | `not null: primary key`|
