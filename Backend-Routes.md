@@ -9,17 +9,17 @@
 * `POST` `/api/session` - log in
 * `DELETE` `/api/session` - log out
 ### `stocks`
-* `GET` `/api/stock/:stockId` - returns stock ticker symbol
+* `GET` `/api/stock/:stock_id` - returns stock ticker symbol
 ### `portfolio`
-* `GET` `/api/portfolio/:userId` - return user's portfolio information
+* `GET` `/api/portfolio/:user_id` - return user's portfolio information
 * `POST` `/api/portfolio/` - add stocks and stock amount to portfolio via purchase
-* `PATCH` `/api/portfolio/:userId` - update stock amount
+* `PATCH` `/api/portfolio/:user_id` - update stock amount
 ### `watchlist`
-* `GET` `/api/watchlist/:userId` - return user's watchlist information
+* `GET` `/api/watchlist/:user_id` - return user's watchlist information
 * `POST` `/api/watchlist/` - add a stock to user watchlist
-* `DELETE` `/api/watchlist/:userId` - remove stock from user watchlist
+* `DELETE` `/api/watchlist/:id` - remove stock from user watchlist
 ### `transactions`
-* `GET` `/api/transactions/:userId` - return user's transaction history
+* `GET` `/api/transactions/:user_id` - return user's transaction history
 * `POST` `/api/transactions/` - create a new transaction
 ### `externalAPI`
 * `GET` `(external api call)` - returns stock data
