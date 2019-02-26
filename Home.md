@@ -1,5 +1,6 @@
 Welcome to the Goblin wiki!
 <br/><br/>
+placeholder live ver
 Table of Contents: 
 <br/>
 * [MVP List](https://github.com/100LinesLater/Goblin/wiki/MVP-List)
