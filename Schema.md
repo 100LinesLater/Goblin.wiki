@@ -9,7 +9,7 @@
 | `email` | `string` | `not null` |
 | `session_token` | `string` | `not null` |
 | `password_digest` | `string` | `not null` |
-| `buying_power` | `float` | `not null` |
+| `buying_power` | `integer` | `not null` |
 
 <br/>
 
@@ -47,4 +47,4 @@
 | `user_id` | `integer` | `not null: foreign key` |
 | `stock_id` | `integer` | `not null: foreign key` |
 | `stock_difference` | `integer` | `not null`|
-| `tx_date` | `date` | `not null` |
+| `transaction_date` | `date` | `not null` |
