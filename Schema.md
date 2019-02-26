@@ -6,11 +6,11 @@
 | `id` | `integer` | `not null: primary key`|
 | `first_name` | `string` | `not null` |
 | `last_name` | `string` | `not null` |
-| `email` | `string` | `not null` |
+| `email` | `string` | `not null`, `unique: true` |
 | `session_token` | `string` | `not null` |
 | `password_digest` | `string` | `not null` |
 | `buying_power` | `integer` | `not null` |
-
+Buying Power is in cents. 
 <br/>
 
 ## Stock
@@ -27,7 +27,7 @@
 | `id` | `integer` | `not null: primary key`|
 | `user_id` | `integer` | `not null: foreign key` |
 | `stock_id` | `integer` | `not null: foreign key`|
-| `stock_amount` | `integer` | `not null` |
+| `num_shares` | `integer` | `not null` |
 
 <br/>
 
@@ -48,3 +48,4 @@
 | `stock_id` | `integer` | `not null: foreign key` |
 | `stock_difference` | `integer` | `not null`|
 | `transaction_date` | `date` | `not null` |
+Stock Difference is number of shares bought or sold
