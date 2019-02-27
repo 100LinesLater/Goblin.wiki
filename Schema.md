@@ -12,9 +12,8 @@
 | `buying_power` | `integer` | `not null` |
 
 add_index :user, :email, unique: true <br/>
-has_many stocks through portfolio
-has_many watched_stocks through watchlist
-has_many 
+has_many stocks through portfolio <br/>
+has_many watched_stocks through watchlist <br/>
 Buying Power is in cents. 
 <br/>
 
@@ -44,7 +43,7 @@ Joins :stock and :user tables
 | `stock_id` | `integer` | `not null: foreign key`|
 | `user_id` | `integer` | `not null: foreign key` |
 
-add_index :watchlist, [:user_id, :stock_id], unique: true
+add_index :watchlist, [:user_id, :stock_id], unique: true <br/>
 Joins :stock and :user tables
 
 <br/>
@@ -58,5 +57,5 @@ Joins :stock and :user tables
 | `stock_difference` | `integer` | `not null`|
 | `transaction_date` | `date` | `not null` |
 
-Joins :user and :stock tables
+Joins :user and :stock tables <br/>
 Stock Difference is number of shares bought or sold
