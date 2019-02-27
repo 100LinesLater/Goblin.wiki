@@ -10,6 +10,8 @@
 | `session_token` | `string` | `not null` |
 | `password_digest` | `string` | `not null` |
 | `buying_power` | `integer` | `not null` |
+
+add_index :user, :email, unique: true
 Buying Power is in cents. 
 <br/>
 
@@ -38,6 +40,8 @@ Buying Power is in cents.
 | `stock_id` | `integer` | `not null: foreign key`|
 | `user_id` | `integer` | `not null: foreign key` |
 
+add_index :watchlist, [:user_id, :stock_id], unique: true
+
 <br/>
 
 ## `Transactions`
@@ -48,4 +52,5 @@ Buying Power is in cents.
 | `stock_id` | `integer` | `not null: foreign key` |
 | `stock_difference` | `integer` | `not null`|
 | `transaction_date` | `date` | `not null` |
+
 Stock Difference is number of shares bought or sold
