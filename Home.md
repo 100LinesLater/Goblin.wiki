@@ -1,7 +1,8 @@
 Welcome to the Goblin wiki!
 <br/><br/>
-placeholder live ver
 Table of Contents: 
+<br/><br/>
+[Live Project]()
 <br/>
 * [MVP List](https://github.com/100LinesLater/Goblin/wiki/MVP-List)
 * [Database Schema](https://github.com/100LinesLater/Goblin/wiki/Schema)
