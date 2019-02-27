@@ -11,7 +11,7 @@
 | `password_digest` | `string` | `not null` |
 | `buying_power` | `integer` | `not null` |
 
-add_index :user, :email, unique: true
+add_index :user, :email, unique: true <br/>
 Buying Power is in cents. 
 <br/>
 
