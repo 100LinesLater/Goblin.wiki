@@ -33,19 +33,19 @@
         id: 1,
         userId: 7,
         stockId: 1, 
-        stockAmount: 20
+        numShares: 20
       },
       2: {
         id: 2,
         userId: 7,
         stockId: 3, 
-        stockAmount: 13
+        numShares: 13
       },
       3: {
         id: 3,
         userId: 39,
         stockId: 2, 
-        stockAmount: 67
+        numShares: 67
       }
     },
     watchlists: {
@@ -76,28 +76,28 @@
         userId: 39,
         stockId: 2, 
         stockDifference: -20, 
-        txDate: 04/05/2018
+        transactionDate: 04/05/2018
       },
       2: {
         id: 2,
         userId: 39,
         stockId: 3, 
         stockDifference: 15, 
-        txDate: 04/10/2018
+        transactionDate: 04/10/2018
       },
       3: {
         id: 3,
         userId: 39,
         stockId: 2, 
         stockDifference: 100, 
-        txDate: 04/16/2018
+        transactionDate: 04/16/2018
       },
       4: {
         id: 4,
         userId: 7,
         stockId: 1, 
         stockDifference: -6, 
-        txDate: 07/01/2018
+        transactionDate: 07/01/2018
       }
     }
   },
